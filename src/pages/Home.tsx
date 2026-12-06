@@ -176,9 +176,9 @@ function ProductCard({ product }: { product: Product }) {
 }
 
 const approachSteps = [
-    { index: "01 / NOTICE", title: "Start with the snag.", body: "Find the repeated chore, the scattered information, the task that takes longer than it should." },
-    { index: "02 / FOCUS", title: "Keep the job clear.", body: "Strip away the noise. Use automation and agentic AI where they make a real difference." },
-    { index: "03 / MAKE", title: "Make it useful.", body: "Ship a small, thoughtful solution that fits naturally into the day and earns its place there." },
+    { index: "01 / NOTICE", title: "Start with the snag.", body: "We identify the repeated chore, the scattered information, the task that takes longer than it should." },
+    { index: "02 / FOCUS", title: "Keep the job clear.", body: "We strip away the noise. Automate where it makes sense. Build with ease of use in mind." },
+    { index: "03 / MAKE", title: "Make it useful.", body: "We ship a small, thoughtful solution that fits naturally into the day and earns its place there." },
 ];
 
 export default function Home() {
@@ -186,7 +186,7 @@ export default function Home() {
         <>
             <Section labelledBy="hero-title" className="relative grid overflow-hidden pt-14 pb-18 md:min-h-160 md:grid-cols-5 md:items-center md:pt-16 md:pb-24 lg:min-h-175 lg:grid-cols-2">
                 <div className="relative z-10 md:col-span-3 md:pt-6 lg:col-span-1 xl:pl-16">
-                    <div className="mb-6 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500 uppercase md:mb-7"><PulseDot />SOLUTIONS TO HELP YOU SCALE</div>
+                    <div className="mb-6 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500 uppercase md:mb-7"><PulseDot />PRACTICAL SOLUTIONS</div>
                     <h1 className={`${display} max-w-3xl text-5xl leading-none tracking-tighter sm:text-6xl lg:text-7xl 2xl:text-8xl`} id="hero-title">
                         A pragmatic<br /><span className="text-teal-dark">approach</span>
                     </h1>
@@ -201,18 +201,18 @@ export default function Home() {
             <Section id="studio" labelledBy="studio-title" className="border-t border-line pt-6 pb-18 md:pb-28">
                 <div className="mt-12 grid md:mt-20 md:grid-cols-2 md:items-center md:gap-12 lg:gap-16 xl:mx-16">
                     <h2 className={`${display} text-4xl leading-none tracking-tighter sm:text-5xl md:text-6xl xl:text-7xl`} id="studio-title">
-                        Removing{" "}<em className="text-teal-dark not-italic">friction</em>{" "}
+                        Removing{" "}<em className="text-teal-dark not-italic">roadblocks</em>{" "}
                     </h2>
                     <div className="pt-9 text-sm leading-loose text-slate-600 md:pt-0">
                         <p className="max-w-lg font-display text-lg leading-relaxed font-medium tracking-tight text-ink md:text-xl">Kitbag Labs is a modern venture studio for practical ideas with a job to do.</p>
-                        <p className="max-w-lg mt-2">We spot the friction, then build focused solutions to remove it. Our tools are designed to tackle operational mis-alignment or missing workflows. They focus on eliminating roadblocks in a way that optimizes your time so you can tackle what's important, growing your business.</p>
+                        <p className="max-w-lg mt-2">We spot the friction, then build focused solutions to remove it. Our tools are designed to address operational mis-alignment or missing workflows. They focus on eliminating roadblocks in a way that optimizes your time so you can tackle what's important. Our tools are here to help you maximize your potential.</p>
                     </div>
                 </div>
             </Section>
 
             <Section id="approach" labelledBy="approach-title" className="border-t border-line pt-6 pb-18 md:pb-28 xl:px-16">
                 <h2 id="approach-title" className={`${display} mt-12 mb-10 text-4xl leading-none tracking-tighter sm:text-5xl md:mt-16 md:text-6xl md:mb-16 xl:text-7xl`}>
-                    Solutions to{" "}<span className="text-teal-dark">help you{" "}</span>scale
+                    Delivering{" "}<span className="text-teal-dark">targeted{" "}</span>solutions
                 </h2>
                 <div className="grid border-t border-line md:grid-cols-3">
                     {approachSteps.map((step, i) => (
