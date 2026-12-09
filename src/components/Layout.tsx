@@ -55,7 +55,8 @@ function Footer() {
                         <a href="/privacy" className="hover:text-teal-dark transition-colors">Privacy</a>
                     </nav>
                 </div>
-                <div className="border-t border-ink/10 pt-4 text-2xs font-bold tracking-widest text-slate-500 text-center">
+                <div className="flex flex-col gap-2 border-t border-ink/10 pt-4 text-2xs font-bold tracking-widest text-slate-500 text-center">
+                    <address className="not-italic">1905 SHERMAN ST STE 200-2081, DENVER, CO 80203</address>
                     <span>© {new Date().getFullYear()} KITBAG LABS. ALL RIGHTS RESERVED</span>
                 </div>
             </div>
