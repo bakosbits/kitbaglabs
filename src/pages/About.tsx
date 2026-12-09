@@ -31,6 +31,9 @@ export default function About() {
                         </article>
                     ))}
                 </div>
+                <p className="max-w-lg mt-2">There are just a few of the principles I follow when thinking about solving problems with software.</p>
+                <p className="max-w-lg mt-2">Rich Bakos</p>
+                <p className="max-w-lg">Owner</p>
             </Section>
 
             <Section labelledBy="about-cta-title" className="border-t border-line pt-6 pb-18 md:pb-26 xl:px-16">
