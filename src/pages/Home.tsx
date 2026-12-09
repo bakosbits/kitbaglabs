@@ -22,7 +22,7 @@ function RouteChip({ position, icon, children }: { position: string; icon: React
 function RouteMap() {
     return (
         <div className="relative mx-auto aspect-7/6 w-full max-w-lg text-slate-300 lg:max-w-xl" aria-label="Kitbag Labs delivers practical tools" role="img">
-            <div className="absolute top-3 left-8 z-10 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500"><PulseDot />MAZIMIZE YOUR BUSINESS POTENTIAL</div>
+            <div className="absolute top-3 left-8 z-10 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500"><PulseDot />MAXIMIZE YOUR POTENTIAL</div>
             <svg className="absolute top-[5%] left-[4%] h-11/12 w-11/12 overflow-visible" viewBox="0 0 580 480" fill="none" aria-hidden="true">
                 <path d="M80 96C172 29 353 29 454 105C544 173 543 304 446 373C340 449 163 427 79 339C17 275 15 153 80 96Z" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 10" />
                 <path d="M80 96C165 166 188 239 142 340M454 105C357 165 324 235 446 373M80 339C194 284 350 280 446 373M80 96C218 122 374 144 454 105" stroke="currentColor" strokeWidth="1.25" />
@@ -36,7 +36,7 @@ function RouteMap() {
             <RouteChip position="top-2/6 right-2" icon={<Sparkles />}>Improved workflows</RouteChip>
             <RouteChip position="top-2/5 left-0 md:-left-3" icon={<ArrowDownRight />}>Tools that work with you</RouteChip>
             <RouteChip position="right-0 bottom-1/5" icon={<FileText />}>Less Friction</RouteChip>
-            <RouteChip position="bottom-1/6 left-1/6" icon={<ShoppingBag />}>Measurable results</RouteChip>
+            <RouteChip position="bottom-1/6 left-1/6" icon={<ShoppingBag />}>Modern advantages</RouteChip>
             <div className="absolute top-1/2 left-1/2 z-10 flex size-32 -translate-1/2 flex-col items-center justify-center gap-2 rounded-full border border-ink/10 bg-white/90 px-3 text-center shadow-2xl shadow-ink/10 md:size-36 lg:size-40">
                 <img className="size-12 object-contain md:size-20 lg:size-24" src="/kitbag-logo.svg" alt="" />
             </div>
@@ -176,9 +176,9 @@ function ProductCard({ product }: { product: Product }) {
 }
 
 const approachSteps = [
-    { index: "01 / NOTICE", title: "Start with the snag.", body: "We identify the repeated chore, the scattered information, the task that takes longer than it should." },
-    { index: "02 / FOCUS", title: "Keep the job clear.", body: "We strip away the noise. Automate where it makes sense. Build with ease of use in mind." },
-    { index: "03 / MAKE", title: "Make it useful.", body: "We ship a small, thoughtful solution that fits naturally into the day and earns its place there." },
+    { index: "01 / NOTICE", title: "Start with the snag", body: "We identify the repeated chore, the scattered information, the task that takes longer than it should." },
+    { index: "02 / FOCUS", title: "Keep the job clear", body: "We strip away the noise. Automate where it makes sense. Build with ease of use in mind." },
+    { index: "03 / MAKE", title: "Make it useful", body: "We ship a small, thoughtful solution that fits naturally into the day and earns its place there." },
 ];
 
 export default function Home() {

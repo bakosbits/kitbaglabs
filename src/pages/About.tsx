@@ -4,9 +4,9 @@ import { Button, Section, display } from "../components/ui";
 import { ArrowUpRight } from "lucide-react";
 
 const principles = [
-    { index: "01 / PRACTICAL", title: "Useful beats impressive.", body: "Every product starts with a real roadblock, and it has to earn its place in someone's day." },
-    { index: "02 / FOCUSED", title: "One job, done well.", body: "I keep tools small and clear. If a feature doesn't help the job, it doesn't ship." },
-    { index: "03 / MODERN", title: "Use AI where it make sense.", body: "Automation and agentic AI are ingredients, not the point. They are put to use when they make a real difference." },
+    { index: "01 / PRACTICAL", title: "Useful beats impressive", body: "Every product starts with a real roadblock, and it has to earn its place in someone's day." },
+    { index: "02 / FOCUSED", title: "One job, done well", body: "I keep tools small and clear. If a feature doesn't help the job, it doesn't ship." },
+    { index: "03 / MODERN", title: "Use AI where it make sense", body: "Automation and agentic AI are ingredients, not the point. They are put to use when they make a real difference." },
 ];
 
 export default function About() {
@@ -15,12 +15,13 @@ export default function About() {
             <PageIntro
                 id="about-title"
                 label="ABOUT"
-                title={<>We build for the <span className="text-teal-dark">small things</span> that slow us down.</>}
-                lead="Kitbag Labs is an independent venture studio that I started as an outlet for me to combine <br />1. The vast cross funtional knowledge and skillset I honed throughout my successful leadership career <br />2. My passion to solve problems throught software."
+                title={<>Built for the <span className="text-teal-dark">small things</span> that slow us down</>}
+                lead="Kitbag Labs is an independent venture studio that I started as an outlet for me to combine my professional expertise with my passion to solve problems through software. My current focus is the SMB space. It's a market that is underserved and overshadowed by the glitter of larger enterprise tools."
+                children={<>Rich Bakos<br />Owner</>}
             />
 
             <Section labelledBy="principles-title" className="border-t border-line pt-6 pb-18 md:pb-28 xl:px-16">
-                <h2 id="principles-title" className={`${display} mt-12 mb-10 text-3xl leading-none tracking-tighter sm:text-4xl md:mt-16 md:mb-16 md:text-5xl`}>A kit of tools, each with a job to do.</h2>
+                <h2 id="principles-title" className={`${display} mt-12 mb-10 text-3xl leading-none tracking-tighter sm:text-4xl md:mt-16 md:mb-16 md:text-5xl`}>A kit of tools, each with a job to do</h2>
                 <div className="grid border-t border-line md:grid-cols-3">
                     {principles.map((item, i) => (
                         <article key={item.index} className={`border-b border-line py-5 md:border-b-0 md:pt-6 md:pr-8 md:pb-0${i > 0 ? " md:border-l md:pl-8" : ""}`}>
