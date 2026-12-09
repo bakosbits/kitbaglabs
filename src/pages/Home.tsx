@@ -21,8 +21,8 @@ function RouteChip({ position, icon, children }: { position: string; icon: React
 
 function RouteMap() {
     return (
-        <div className="relative mx-auto aspect-7/6 w-full max-w-lg text-slate-300 lg:max-w-xl" aria-label="Kitbag Labs turns everyday friction into practical tools" role="img">
-            <div className="absolute top-3 left-8 z-10 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500"><PulseDot />MAZIMIZE YOUR GROWTH POTENTIAL</div>
+        <div className="relative mx-auto aspect-7/6 w-full max-w-lg text-slate-300 lg:max-w-xl" aria-label="Kitbag Labs delivers practical tools" role="img">
+            <div className="absolute top-3 left-8 z-10 flex items-center gap-2 text-2xs font-bold tracking-widest text-slate-500"><PulseDot />MAZIMIZE YOUR BUSINESS POTENTIAL</div>
             <svg className="absolute top-[5%] left-[4%] h-11/12 w-11/12 overflow-visible" viewBox="0 0 580 480" fill="none" aria-hidden="true">
                 <path d="M80 96C172 29 353 29 454 105C544 173 543 304 446 373C340 449 163 427 79 339C17 275 15 153 80 96Z" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 10" />
                 <path d="M80 96C165 166 188 239 142 340M454 105C357 165 324 235 446 373M80 339C194 284 350 280 446 373M80 96C218 122 374 144 454 105" stroke="currentColor" strokeWidth="1.25" />
@@ -33,10 +33,10 @@ function RouteMap() {
                 <circle cx="446" cy="373" r="7" fill="#19ad98" />
                 <circle cx="337" cy="277" r="5" fill="#182246" />
             </svg>
-            <RouteChip position="top-2/6 right-2" icon={<Sparkles />}>Improve workflows</RouteChip>
+            <RouteChip position="top-2/6 right-2" icon={<Sparkles />}>Improved workflows</RouteChip>
             <RouteChip position="top-2/5 left-0 md:-left-3" icon={<ArrowDownRight />}>Tools that work with you</RouteChip>
-            <RouteChip position="right-0 bottom-1/5" icon={<FileText />}>Less friction</RouteChip>
-            <RouteChip position="bottom-1/6 left-1/6" icon={<ShoppingBag />}>Everyday utility</RouteChip>
+            <RouteChip position="right-0 bottom-1/5" icon={<FileText />}>Less Friction</RouteChip>
+            <RouteChip position="bottom-1/6 left-1/6" icon={<ShoppingBag />}>Measurable results</RouteChip>
             <div className="absolute top-1/2 left-1/2 z-10 flex size-32 -translate-1/2 flex-col items-center justify-center gap-2 rounded-full border border-ink/10 bg-white/90 px-3 text-center shadow-2xl shadow-ink/10 md:size-36 lg:size-40">
                 <img className="size-12 object-contain md:size-20 lg:size-24" src="/kitbag-logo.svg" alt="" />
             </div>
@@ -190,7 +190,7 @@ export default function Home() {
                     <h1 className={`${display} max-w-3xl text-5xl leading-none tracking-tighter sm:text-6xl lg:text-7xl 2xl:text-8xl`} id="hero-title">
                         A pragmatic<br /><span className="text-teal-dark">approach</span>
                     </h1>
-                    <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-600 md:mt-7 md:text-base">We deliver solutions designed to eliminate roadblocks so you can focus on what's important, growing your business.</p>
+                    <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-600 md:mt-7 md:text-base">Our solutions are built to eliminate roadblocks so you can focus on moving your day forward.</p>
                     <div className="mt-6 flex md:mt-8">
                         <Button href="#kit">Explore our solutions <ArrowRight size={17} /></Button>
                     </div>
@@ -205,7 +205,7 @@ export default function Home() {
                     </h2>
                     <div className="pt-9 text-sm leading-loose text-slate-600 md:pt-0">
                         <p className="max-w-lg font-display text-lg leading-relaxed font-medium tracking-tight text-ink md:text-xl">Kitbag Labs is a modern venture studio for practical ideas with a job to do.</p>
-                        <p className="max-w-lg mt-2">We spot the friction, then build focused solutions to remove it. Our tools are designed to address operational mis-alignment or missing workflows. They focus on eliminating roadblocks in a way that optimizes your time so you can tackle what's important. Our tools are here to help you maximize your potential.</p>
+                        <p className="max-w-lg mt-2">We spot snags that slow things down, then build focused solutions to remove the blocker. Our tools address gotchas that are keeping you from scaling to your full potential. Any solution we develop maintains a narrow focus, and that's intentional.</p>
                     </div>
                 </div>
             </Section>
@@ -229,7 +229,7 @@ export default function Home() {
                 <div className="mb-10 grid md:mb-16 md:grid-cols-3 md:items-end md:gap-12">
                     <div className="md:col-span-2">
                         <h2 id="products-title" className={`${display} mt-7 text-4xl leading-none tracking-tighter sm:text-5xl md:mt-9 md:text-6xl xl:text-7xl`}>
-                            Pragmatic solutions{" "}<br className="hidden md:inline" /><span className="text-slate-300">Real momentum</span>
+                            Pragmatic solutions{" "}<br /><span className="text-slate-300">Real momentum</span>
                         </h2>
                     </div>
                 </div>

@@ -4,9 +4,9 @@ import { Button, Section, display } from "../components/ui";
 import { ArrowUpRight } from "lucide-react";
 
 const principles = [
-    { index: "01 / PRACTICAL", title: "Useful beats impressive.", body: "Every product starts with a real, repeated annoyance and has to earn its place in someone's day." },
-    { index: "02 / FOCUSED", title: "One job, done well.", body: "We keep tools small and clear. If a feature doesn't help the job, it doesn't ship." },
-    { index: "03 / HONEST", title: "AI where it helps.", body: "Automation and agentic AI are ingredients, not the point. We use them when they make a real difference." },
+    { index: "01 / PRACTICAL", title: "Useful beats impressive.", body: "Every product starts with a real roadblock, and it has to earn its place in someone's day." },
+    { index: "02 / FOCUSED", title: "One job, done well.", body: "I keep tools small and clear. If a feature doesn't help the job, it doesn't ship." },
+    { index: "03 / MODERN", title: "Use AI where it make sense.", body: "Automation and agentic AI are ingredients, not the point. They are put to use when they make a real difference." },
 ];
 
 export default function About() {
@@ -16,7 +16,7 @@ export default function About() {
                 id="about-title"
                 label="ABOUT"
                 title={<>We build for the <span className="text-teal-dark">small things</span> that slow us down.</>}
-                lead="Kitbag Labs is an independent venture studio. We research everyday and everyday-business friction, then build hyper-focused products and services to remove it."
+                lead="Kitbag Labs is an independent venture studio that I started as an outlet for me to combine <br />1. The vast cross funtional knowledge and skillset I honed throughout my successful leadership career <br />2. My passion to solve problems throught software."
             />
 
             <Section labelledBy="principles-title" className="border-t border-line pt-6 pb-18 md:pb-28 xl:px-16">
