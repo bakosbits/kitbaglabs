@@ -16,7 +16,7 @@ export default function About() {
                 id="about-title"
                 label="ABOUT"
                 title={<>Built for the <span className="text-teal-dark">small things</span> that slow us down</>}
-                lead="Kitbag Labs is an independent venture studio that I started as an outlet for me to combine my professional expertise with my passion to solve problems through software. The current focus is the SMB space. It's a market that is underserved and overshadowed by the glitter of larger enterprise tools."
+                lead="Kitbag Labs is an independent venture studio that I started as an outlet for me to combine lessons learned thoughout my successful career with my passion to solve problems through software. The current focus is the SMB space. It's a market that is underserved and overshadowed by the glitter of larger enterprise tools."
             />
 
             <Section labelledBy="principles-title" className="border-t border-line pt-6 pb-18 md:pb-28 xl:px-16">
@@ -30,7 +30,7 @@ export default function About() {
                         </article>
                     ))}
                 </div>
-                <p className="max-w-xl mt-6 text-sm leading-relaxed text-slate-600 md:mt-8 md:text-base">These are just a few of the principles I follow when thinking about solving problems with software.</p>
+                <p className="max-w-xl mt-6 text-sm leading-relaxed text-slate-600 md:mt-8 md:text-base">These are just a few of the principles that drive me when thinking about solving problems with software.</p>
                 <div className="mt-8 flex flex-col gap-1 border-l-2 border-teal-dark pl-4 md:mt-10">
                     <span className={`${display} text-lg leading-tight tracking-tight md:text-xl`}>Rich Bakos</span>
                     <span className="text-2xs font-bold tracking-widest text-slate-500">FOUNDER / KITBAG LABS</span>
