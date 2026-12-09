@@ -7,7 +7,7 @@ export function PageIntro({ id, title, lead, centered = false, children }: { id:
         <Section labelledBy={id} className="pt-6 pb-12 md:pt-7 md:pb-16 xl:px-16">
             <h1 id={id} className={`${display} mt-12 max-w-4xl ${centered ? "mx-auto text-center" : ""} text-4xl leading-none tracking-tighter sm:text-5xl md:mt-16 md:text-6xl xl:text-7xl`}>{title}</h1>
             {lead && <p className={`mt-6 max-w-xl ${centered ? "mx-auto text-center" : ""} text-sm leading-relaxed text-slate-600 md:mt-8 md:text-base`}>{lead}</p>}
-            {children}
+            {children && <p className={`mt-6 max-w-xl ${centered ? "mx-auto text-center" : ""} text-sm leading-relaxed text-slate-600 md:mt-8 md:text-base`}>{children}</p>}}
         </Section>
     );
 }
